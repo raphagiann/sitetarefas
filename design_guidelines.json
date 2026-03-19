@@ -1,0 +1,154 @@
+{
+  "project_name": "ZenTask - Minimalist Task Manager",
+  "design_philosophy": {
+    "identity": "E1: Anti-AI Minimalist",
+    "core_principles": [
+      "Generous Whitespace: 3x more padding than standard.",
+      "Typography as UI: Big headings, small labels.",
+      "Texture over Flatness: Subtle noise/grain on backgrounds.",
+      "Function is Beauty: No decorative illustrations, only functional data visualization."
+    ],
+    "mood": "Calm, Focused, Professional, Swiss-Style",
+    "theme_strategy": "Light Mode Dominant (Bone/Paper aesthetic). Dark mode accessible but secondary."
+  },
+  "typography": {
+    "font_family": {
+      "headings": "\"Plus Jakarta Sans\", sans-serif",
+      "body": "\"Inter\", sans-serif",
+      "mono": "\"Geist Mono\", \"JetBrains Mono\", monospace"
+    },
+    "scale": {
+      "hero": "text-5xl md:text-7xl font-bold tracking-tight",
+      "h1": "text-4xl font-semibold tracking-tight",
+      "h2": "text-2xl font-medium tracking-tight",
+      "h3": "text-xl font-medium",
+      "body": "text-base leading-relaxed text-zinc-600",
+      "caption": "text-xs font-mono uppercase tracking-widest text-zinc-400"
+    },
+    "rules": [
+      "Never use 'Inter' for Headings. Use Plus Jakarta Sans.",
+      "Headings > 32px must use tracking-tight.",
+      "Use Mono font for dates, IDs, and status labels."
+    ]
+  },
+  "colors": {
+    "palette": {
+      "background": "#FAF9F6",
+      "surface": "#FFFFFF",
+      "foreground": "#18181B",
+      "primary": "#4338ca",
+      "primary_foreground": "#FFFFFF",
+      "secondary": "#F4F4F5",
+      "secondary_foreground": "#18181B",
+      "muted": "#F4F4F5",
+      "muted_foreground": "#71717A",
+      "border": "#E4E4E7",
+      "input": "#E4E4E7",
+      "ring": "#4338ca"
+    },
+    "status": {
+      "todo": {
+        "bg": "#F4F4F5",
+        "text": "#71717A",
+        "border": "#E4E4E7"
+      },
+      "in_progress": {
+        "bg": "#EFF6FF",
+        "text": "#2563EB",
+        "border": "#BFDBFE"
+      },
+      "done": {
+        "bg": "#F0FDF4",
+        "text": "#16A34A",
+        "border": "#BBF7D0"
+      },
+      "urgent": {
+        "bg": "#FEF2F2",
+        "text": "#DC2626",
+        "border": "#FECACA"
+      }
+    },
+    "rules": [
+      "Avoid pure black (#000000). Use Zinc-950 (#09090b).",
+      "Avoid pure white backgrounds (#FFFFFF) for the main app body. Use 'Bone' (#FAF9F6). Use Pure White only for Cards/Surfaces.",
+      "Interactive elements must have clear hover states (darken by 10%)."
+    ]
+  },
+  "layout_grid": {
+    "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+    "dashboard_grid": "grid grid-cols-1 md:grid-cols-12 gap-6",
+    "modes": {
+      "bento": {
+        "hero": "col-span-12 md:col-span-8 lg:col-span-9",
+        "sidebar": "col-span-12 md:col-span-4 lg:col-span-3",
+        "stat_card": "col-span-12 sm:col-span-6 md:col-span-3"
+      }
+    },
+    "spacing": {
+      "section_gap": "gap-12",
+      "card_padding": "p-6 md:p-8",
+      "internal_gap": "space-y-6"
+    }
+  },
+  "components": {
+    "buttons": {
+      "base": "inline-flex items-center justify-center whitespace-nowrap rounded-md text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50",
+      "variants": {
+        "default": "bg-primary text-primary-foreground shadow hover:bg-primary/90 h-10 px-6 py-2",
+        "outline": "border border-input bg-background shadow-sm hover:bg-accent hover:text-accent-foreground h-10 px-6 py-2",
+        "ghost": "hover:bg-accent hover:text-accent-foreground h-10 px-4",
+        "link": "text-primary underline-offset-4 hover:underline h-10 px-0"
+      }
+    },
+    "cards": {
+      "style": "bg-white border border-border/40 shadow-sm rounded-xl overflow-hidden",
+      "hover": "hover:shadow-md transition-shadow duration-200"
+    },
+    "inputs": {
+      "style": "flex h-10 w-full rounded-md border border-input bg-transparent px-3 py-1 text-sm shadow-sm transition-colors file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:cursor-not-allowed disabled:opacity-50"
+    },
+    "task_item": {
+      "style": "group flex items-center justify-between p-4 bg-white border border-border/50 rounded-lg hover:border-primary/50 transition-all cursor-pointer",
+      "motion": "initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, scale: 0.95 }}"
+    }
+  },
+  "visual_assets": {
+    "login_background": {
+      "url": "https://images.unsplash.com/photo-1758229296844-f2b0e86b50f0?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzh8MHwxfHNlYXJjaHwyfHxtaW5pbWFsaXN0JTIwYXJjaGl0ZWN0dXJhbCUyMHdoaXRlJTIwY29uY3JldGUlMjBzaGFkb3d8ZW58MHx8fHwxNzczOTM0Njk2fDA&ixlib=rb-4.1.0&q=85",
+      "alt": "Minimalist geometric concrete wall with shadows",
+      "usage": "Full screen background for Login/Register with overlay 'bg-white/80' backdrop-blur-sm"
+    },
+    "empty_state": {
+      "url": "https://images.unsplash.com/photo-1615194787278-25ca9b7c5a16?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA3MDR8MHwxfHNlYXJjaHwyfHxtaW5pbWFsaXN0JTIwd2hpdGUlMjBkZXNrJTIwemVuJTIwcGxhbnR8ZW58MHx8fHwxNzczOTM0NzAwfDA&ixlib=rb-4.1.0&q=85",
+      "alt": "Minimalist plant on desk",
+      "usage": "Displayed when task list is empty"
+    },
+    "profile_placeholder": {
+      "url": "https://images.unsplash.com/photo-1758613654360-45f1ff78c0cf?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MDV8MHwxfHNlYXJjaHwxfHxtaW5pbWFsaXN0JTIwcHJvZmVzc2lvbmFsJTIwcG9ydHJhaXQlMjB3aGl0ZSUyMGJhY2tncm91bmR8ZW58MHx8fHwxNzczOTM0NzA1fDA&ixlib=rb-4.1.0&q=85",
+      "alt": "User profile",
+      "usage": "Default avatar"
+    }
+  },
+  "motion_guidelines": {
+    "page_transition": {
+      "initial": { "opacity": 0, "y": 20 },
+      "animate": { "opacity": 1, "y": 0 },
+      "exit": { "opacity": 0, "y": -20 },
+      "transition": { "duration": 0.3, "ease": "easeOut" }
+    },
+    "list_stagger": 0.05,
+    "hover_scale": 1.02
+  },
+  "accessibility": {
+    "contrast": "Ensure all text meets APCA Silver/WCAG AA standards.",
+    "focus_states": "All interactive elements must have a visible ring-offset-2 ring-2 ring-primary focus state.",
+    "aria": "Use aria-label for icon-only buttons."
+  },
+  "universal_guidelines": [
+    "Do NOT use complete transparent backgrounds for dropdowns/overlays.",
+    "All interactive elements MUST include data-testid attributes.",
+    "Use sonner for toasts.",
+    "Components MUST use named exports.",
+    "Pages MUST use default exports."
+  ]
+}
