@@ -15,6 +15,11 @@ export default function AuthPage() {
   const { login, register } = useAuth();
   const navigate = useNavigate();
 
+  const toggleAuthMode = () => {
+    setFormData({ name: '', email: '', password: '' });
+    setIsLogin(!isLogin);
+  };
+
   const handleSubmit = async (e) => {
     e.preventDefault();
     setIsSubmitting(true);
@@ -120,7 +125,7 @@ export default function AuthPage() {
             <button
               type="button"
               data-testid="toggle-auth-mode"
-              onClick={() => setIsLogin(!isLogin)}
+              onClick={toggleAuthMode}
               className="text-sm text-zinc-600 hover:text-primary transition-colors"
             >
               {isLogin ? 'Não tem conta? Criar uma' : 'Já tem conta? Entrar'}
