@@ -1,0 +1,74 @@
+{
+  "timestamp": "2026-03-19T15:46:19.456766",
+  "total_tests": 11,
+  "passed_tests": 10,
+  "success_rate": "90.9%",
+  "results": [
+    {
+      "test": "User Registration",
+      "success": true,
+      "details": "User ID: user_1773935177.607953",
+      "timestamp": "2026-03-19T15:46:17.847311"
+    },
+    {
+      "test": "User Login",
+      "success": true,
+      "details": "Token received",
+      "timestamp": "2026-03-19T15:46:18.244898"
+    },
+    {
+      "test": "Get Current User",
+      "success": true,
+      "details": "User: Test User 1773935177",
+      "timestamp": "2026-03-19T15:46:18.349032"
+    },
+    {
+      "test": "Create Task",
+      "success": true,
+      "details": "Task ID: task_1773935178.505774",
+      "timestamp": "2026-03-19T15:46:18.524655"
+    },
+    {
+      "test": "Get Tasks",
+      "success": true,
+      "details": "Found 1 tasks",
+      "timestamp": "2026-03-19T15:46:18.658299"
+    },
+    {
+      "test": "Get Tasks (Status Filter)",
+      "success": true,
+      "details": "Found 1 todo tasks",
+      "timestamp": "2026-03-19T15:46:18.830590"
+    },
+    {
+      "test": "Get Tasks (Priority Filter)",
+      "success": true,
+      "details": "Found 1 high priority tasks",
+      "timestamp": "2026-03-19T15:46:18.974085"
+    },
+    {
+      "test": "Get Single Task",
+      "success": true,
+      "details": "Task: Test Task 15:46:18",
+      "timestamp": "2026-03-19T15:46:19.082730"
+    },
+    {
+      "test": "Update Task",
+      "success": true,
+      "details": "Updated task: Updated Test Task",
+      "timestamp": "2026-03-19T15:46:19.225589"
+    },
+    {
+      "test": "Delete Task",
+      "success": true,
+      "details": "Task deleted successfully",
+      "timestamp": "2026-03-19T15:46:19.334984"
+    },
+    {
+      "test": "Auth Protection",
+      "success": false,
+      "details": "Expected 401, got 403",
+      "timestamp": "2026-03-19T15:46:19.456472"
+    }
+  ]
+}
